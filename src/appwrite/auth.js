@@ -32,7 +32,7 @@ export class AuthService {
         }
     }
 
-    async getcurrentuser() {
+    async getCurrentUser() {
         try {
             return await this.account.get();
         } catch (error) {
